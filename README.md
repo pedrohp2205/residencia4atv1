@@ -4,7 +4,7 @@ Aplicação web para gerenciamento de usuários (Create, Read, Update e Delete),
 
 O back-end segue a organização em camadas do projeto de referência [rocketseat-education/05-nest-clean](https://github.com/rocketseat-education/05-nest-clean): o domínio (entidades, contratos e casos de uso) não conhece o framework nem o banco, e a infraestrutura (NestJS, Prisma, HTTP) apenas implementa esses contratos.
 
-**Repositório:** _(preencher com a URL do repositório Git)_
+**Repositório:** _[(Link do Repositório)](https://github.com/pedrohp2205/residencia4atv1)_
 
 ## Tecnologias utilizadas
 
