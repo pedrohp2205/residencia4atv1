@@ -1,7 +1,9 @@
 import { Module } from '@nestjs/common'
 import { ConfigModule } from '@nestjs/config'
 
+import { DatabaseModule } from './database/database.module'
 import { envSchema } from './env/env'
+import { HttpModule } from './http/http.module'
 
 @Module({
   imports: [
@@ -9,6 +11,8 @@ import { envSchema } from './env/env'
       validate: (env) => envSchema.parse(env),
       isGlobal: true,
     }),
+    DatabaseModule,
+    HttpModule,
   ],
 })
 export class AppModule {}
